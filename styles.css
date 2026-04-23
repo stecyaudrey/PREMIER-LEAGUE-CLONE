@@ -35,3 +35,15 @@ td:first-child , td:nth-child(2) ,
 th:first-child , th:nth-child(2) {
   text-align: left;
 }
+.hee {
+  color: pink;
+}
+@media (min-width: 800px) {
+  body {
+    font-weight: bold;
+    font-size: 25px;
+  }
+  .hee {
+    color: lightblue;
+  }
+}
